@@ -1,6 +1,6 @@
 <div align="center">
 
-Hi might as well mention this now, yes me and gordon did stop being friends with domo, we both have our own reasons and also down to for our safety. I have left to take better care of myself, being in TWS was completely fine with me but within the mix of my own mental health, school and family piles all down to being stressful, No i will not dislike domo, I considered Domo a good friend of mine and will not ever be a bad person to me; I will not be at spawn anymore/DW area; i hope everyone can understand that. Thank you :]
+<sub>Hi might as well mention this now, yes me and gordon did stop being friends with domo, we both have our own reasons and also down to for our safety. I have left to take better care of myself, being in TWS was completely fine with me but within the mix of my own mental health, school and family piles all down to being stressful, No i will not dislike domo, I considered Domo a good friend of mine and will not ever be a bad person to me; I will not be at spawn anymore/DW area; i hope everyone can understand that. Thank you :]
 
 <img src="https://file.garden/asK8R4fOscgWTCmj/Untitled14_20261115211216.png"  width="300"> <img src="https://file.garden/asK8R4fOscgWTCmj/Untitled14_20261115211216.png"  width="300"> 
 
