@@ -2,7 +2,7 @@
 
 <sub>Hi might as well mention this now, yes me and gordon did stop being friends with domo, we both have our own reasons and also down to for our safety. I have left to take better care of myself, being in TWS was completely fine with me but within the mix of my own mental health, school and family piles all down to being stressful, No i will not dislike domo, I considered Domo a good friend of mine and will not ever be a bad person to me; I will not be at spawn anymore/DW area; i hope everyone can understand that. If you want to contact me; to any of the spawn friends i made you can; please ask me on my ata though.
 
-Proof of anyone wants it.
+Proof if anyone wants it.
 
 <img width="500" src="https://github.com/user-attachments/assets/7a98a9e0-57dd-4abb-be3d-9411fbca4ba9" />
 
