@@ -13,7 +13,7 @@ everything is a placeholder, watch them for me
   </tr>
   <tr>
     <td><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="place holder"></td>
-    hi im evan
+     <th align="left" hi
   </tr>
   <tr>
     <th colspan="2">wip</th>
