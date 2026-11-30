@@ -27,7 +27,7 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   $\color{FFFFFF}{\text{⠀⠀pokemon}}$<br>
   </tr>
   <tr>
-    <th colspan="2">wip</th>
+    <th colspan="2">im evan the RED waterimp!</th>
   </tr>
 </table>
 
