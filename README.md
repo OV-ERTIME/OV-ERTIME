@@ -1,6 +1,6 @@
 <div align="center">
   
-everything is a placeholder, watch them for me
+new stuff to come on this page soon, i will add my friends section ok
 
 <table>
   <tr>
