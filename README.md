@@ -1,6 +1,6 @@
 <div align="center">
   
-
+everything is a placeholder, watch them for me
 
 <table>
   <tr>
