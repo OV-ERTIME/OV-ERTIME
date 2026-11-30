@@ -32,7 +32,7 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   <tr>
     <th colspan="2">im evan the RED waterimp!</th> 
 
-  [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org)
+  [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org) [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled32_20261129221751.png" width="145">](https://soulvesterr.straw.page)
   </tr>
 </table>
 
