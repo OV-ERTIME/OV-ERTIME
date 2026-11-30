@@ -12,8 +12,8 @@ everything is a placeholder, watch them for me
     <th><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="them lol"></th>
   </tr>
   <tr>
-    <td><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="place holder"></td>
-     <th align="left" hi
+    <td><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker-2.gif" width="200" alt="place holder"></td>
+     <th align="left"> hi
   </tr>
   <tr>
     <th colspan="2">wip</th>
