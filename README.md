@@ -7,7 +7,7 @@ new stuff to come on this page soon, i will add my friends section ok
 
 <table>
   <tr>
-    <th colspan="2">it's time to bring the brain! welcome to shovelware's brain game!</th>
+    <th colspan="2">it's time to bring the brain! Welcome to shovelware's brain game!</th>
   </tr>
   <tr>
     <th align="left">⠀⠀⠀⠀basic info<br> 
