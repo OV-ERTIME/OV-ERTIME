@@ -17,10 +17,14 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   <tr>
     <td><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker-2.gif" width="200" alt="place holder"></td>
      <th align="left"> fandoms (most fixated on to least)
-  $\color{FFFFFF}{\text{⠀⠀shovelwares brain game)}}$<br>
-  $\color{FFFFFF}{\text{⠀⠀frickbears3/fnafb3)}}$<br>
-  $\color{FFFFFF}{\text{⠀⠀nullscape)}}$<br>
-  $\color{FFFFFF}{\text{⠀⠀minecraft story mode)}}$<br>
+  
+  $\color{FFFFFF}{\text{⠀⠀shovelwares brain game}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀frickbears3/fnafb3}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀wander over yonder}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀nullscape}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀minecraft story mode}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀regretevator}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀pokemon}}$<br>
   </tr>
   <tr>
     <th colspan="2">wip</th>
