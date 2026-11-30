@@ -36,4 +36,4 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
 <div align="right">
 
 
-[<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="120">](https://fritz.atabook.org)
+[<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org)
