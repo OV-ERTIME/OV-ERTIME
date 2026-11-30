@@ -10,7 +10,8 @@ everything is a placeholder, watch them for me
     <th align="left">basic info<br> 
 $\color{FFFFFF}{\text{⠀⠀15 yr}}$<br>
 $\color{FFFFFF}{\text{⠀⠀mentally ill}}$<br>
-$\color{FFFFFF}{\text{⠀⠀diagnosed bpd}}$<br> 
+$\color{FFFFFF}{\text{⠀⠀diagnosed bpd}}$<br>
+$\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
     <th><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="them lol"></th>
   </tr>
   <tr>
