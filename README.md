@@ -16,7 +16,11 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   </tr>
   <tr>
     <td><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker-2.gif" width="200" alt="place holder"></td>
-     <th align="left"> hi
+     <th align="left"> fandoms (most fixated on to least)
+  $\color{FFFFFF}{\text{⠀⠀shovelwares brain game)}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀frickbears3/fnafb3)}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀nullscape)}}$<br>
+  $\color{FFFFFF}{\text{⠀⠀minecraft story mode)}}$<br>
   </tr>
   <tr>
     <th colspan="2">wip</th>
