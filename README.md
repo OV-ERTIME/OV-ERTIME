@@ -13,7 +13,7 @@ new stuff to come on this page soon, i will add my friends section ok
     <th align="left">⠀⠀⠀⠀basic info<br> 
 $\color{FFFFFF}{\text{⠀⠀15 yr (-13 dni, 18+ iwec)}}$<br>
 $\color{FFFFFF}{\text{⠀⠀mentally ill (always iwc)}}$<br>
-$\color{FFFFFF}{\text{⠀⠀diagnosed bpd, sad & gad}}$<br>
+$\color{FFFFFF}{\text{⠀⠀diagnosed bpd, sad and gad}}$<br>
 $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
     <th><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="them lol"></th>
   </tr>
