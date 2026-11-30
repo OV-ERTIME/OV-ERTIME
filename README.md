@@ -8,7 +8,7 @@ everything is a placeholder, watch them for me
   </tr>
   <tr>
     <th align="left">basic info<br> 
-<sub> mentally ill, suspected c-ptsd, diagnosed bpd. 
+$\color{FFFFFF}{\text{⠀⠀⠀  ⠀testing}}$<br> 
     <th><img src="https://file.garden/asK8R4fOscgWTCmj/ezgif.com-gif-maker.gif" width="200" alt="them lol"></th>
   </tr>
   <tr>
