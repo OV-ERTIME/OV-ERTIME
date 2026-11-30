@@ -1,7 +1,7 @@
 
 <div align="center">
   
-new stuff to come on this page soon, i will add my friends section ok
+
 
 <div align="center">
 
