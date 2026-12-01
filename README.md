@@ -38,6 +38,20 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
 
 </div>
 
+
+<img width="300" src="https://github.com/user-attachments/assets/30207648-02e1-4603-a854-8f8bc6915bb1" />
+
+
+
+
+
+<div align="right"> THEY POSTED AFTER 10 MONTHS OMGOGMOGOMOMGMOOGMOGMO GMGOGMOGMOMGOMRKEFWEO ok sorry that im a chud :/
+
+
+
+<div align="center">
+
+  
 <details>
   <summary>friends (sign ata to bmf) </summary>
 
