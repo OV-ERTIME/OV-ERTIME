@@ -39,7 +39,7 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
 </div>
 
 
-<img width="300" src="https://github.com/user-attachments/assets/30207648-02e1-4603-a854-8f8bc6915bb1" />
+[<img width="300" src="https://github.com/user-attachments/assets/30207648-02e1-4603-a854-8f8bc6915bb1">](https://www.patreon.com/cw/shovelware)
  
 
 <sub>THEY POSTED AFTER 10 MONTHS  ok sorry that im a chud :/
