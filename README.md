@@ -32,7 +32,7 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   <tr>
     <th colspan="2">He's got smiles for miles, it's your host, the Dancing Banana!</th> 
 
-  [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org) [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled32_20261129221751.png" width="145">](https://soulvesterr.straw.page) 
+  [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org) [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled32_20261129221751.png" width="145">](https://evanbob.straw.page) 
 
   click the icons that take you to links (ata might have some drama in it sorry)
   </tr>
