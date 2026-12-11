@@ -35,6 +35,7 @@ $\color{FFFFFF}{\text{⠀⠀yumeshipper + muitishipper}}$<br>
   [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled31_20261129215158.png" width="150">](https://fritz.atabook.org) [<img src="https://file.garden/asK8R4fOscgWTCmj/Untitled32_20261129221751.png" width="145">](https://evanbob.straw.page) 
 
   click the icons that take you to links (ata might have some drama in it sorry)
+  revamp coming soon!
   </tr>
 </table>
 
