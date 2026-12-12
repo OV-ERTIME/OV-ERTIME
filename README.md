@@ -3,8 +3,16 @@
 
 
 <div align="center">
+
+<img src="https://64.media.tumblr.com/2ac9e4a79866388d482237c8e47bbd17/52946d7a4f2a13a0-b0/s2048x3072/1e8c8a29af47437538675616a8be1138282ad8ba.pnj" width=450>
+
+
+
+
   
 [ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page)
+
+
 
   
 <details>
