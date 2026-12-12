@@ -12,7 +12,7 @@
 
 
   
-[ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page)
+[ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page) ⠀⠀⠀  [read](https://docs.google.com/document/d/1TIR2gJnJPu51qK4d5JBx5SVLBZVVYWsgqOZ3cXqBM3w/edit?tab=t.0)
 
 
 
