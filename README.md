@@ -15,7 +15,7 @@
 
 
 
-${\color{#c6eff7} ᥱ᥎ᥲᥒ  or  ⓖіᥒgᥱr}$
+${\color{#c6eff7} ᥱ᥎ᥲᥒ / ⓖіᥒgᥱr}$
 
 
 
