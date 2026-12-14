@@ -15,7 +15,7 @@
 
 
 
-${\color{#c6eff7} ok damn}$
+ <p id=desc>$\color{#f5f7c6}{\textsf{⭑}}$ $\color{#f7c6e4}{\textsf{⋆.𐙚 ̊}}$ $\color{#c6eff7}{\textsf{ᥱ᥎ᥲᥒ / ⓖіᥒgᥱr}}$
 
 
 
