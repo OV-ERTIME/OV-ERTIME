@@ -39,9 +39,20 @@
 </summary> </details>
 
 <details>
-  <summary><sub>ppl who copied me lmao</summary>
+  <summary><sub>read</summary>
 
-<img width="199" height="229" alt="image" src="https://github.com/user-attachments/assets/aa041b7d-dea0-4991-ae26-1ae338597f77" /> <img width="233" height="220" alt="image" src="https://github.com/user-attachments/assets/6a3a06e7-1b8c-4443-a53f-87d89c149c57" /> (this one a joke thoe so its ok cuz its my friends)
+Hi, i wanted to bring somewhat of awareness on what's happening to me right now, you can just simply read and scroll which is kinda the whole point..?
+
+I basically did a commission for an ex-friend of mine @snowyrescue, and after we've stopped being friend a couple days later when i sent the first and second art, i stopped working on it, eventually after me forgetting because of the art projects i needed to do; i finally sent it to her ata: To put it i asked if they could remove my art from their strawpage, because of all the drama that's went down and because we aren't in the best terms and i obviously been talking about it for awhile since i noticed that domo had uncredited my art for their strawpage. <img width="140"  alt="image" src="https://github.com/user-attachments/assets/0d54e1ad-6c11-428b-8339-3c558dc2ae71" />
+<img width="190" alt="image" src="https://github.com/user-attachments/assets/b2f5d149-00e1-456e-bc69-1d97a7b115e9" />
+
+Why is this such an issue didn't you do it for them? Yea i did, but at the end of the day its my art, i felt uncomfy with the art being there decredited, i had said to put the art with credit but since i actually can't find it, i don't have anything for that. It was my fault on my end for being very slow with the art because of school and other things even if i had done other things that prevented me from finishing it, Even though it was a commission for 1k robux which they had the right to hold it over my head till i sent it, so i cannot blame Domo for calling me things as a "scammer". I was fine with the art being credited even if we weren't friends, but as of now i fully don't feel comfy, I had sent a ATA message about it, due to me just trying to finally give the art and asked if they could remove it like i said but it was edited: <img width="450" alt="image" src="https://github.com/user-attachments/assets/0d07f9be-d708-45e9-abda-eb2d0f50326b" />
+
+My IP has been the same for awhile, and i didn't bother to reach out till now so i didn't really know why domo had said that so i would assume to say that afterwards???? Pretty sure my IP changed but i'm not too sure on that because its been the same for awhile now for other atas. 
+
+At the end of the day i was just simply asking if my art can be taken down, and it was just unlistened to, as for the future if i do open commissions i'll try to actually get stuff on time, this was kinda my first ever commission ever and im not too sure if i should call it that..? Idk, but i'll focus to be a more collected and organized person to make sure i won't make mistakes like that in the future, i do not want this to sprial into something worse, but if domo is reading this she can reach out if wanted but not needed unless if she would like the situation to be situated out privately because i don't actually mind that, I kinda just want my work to be credited even if i don't have the proof of it being in me and domos dms but i knew i said that but i left all of those groups due to me not being in TWS anymore.
+
+
 
 
 </summary> </details>
