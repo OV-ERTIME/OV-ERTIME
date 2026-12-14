@@ -15,7 +15,7 @@
 
 
 
-${\color{#c6eff7} ᥱ᥎ᥲᥒ \space or \space ⓖіᥒgᥱr}$
+${\color{#c6eff7} ᥱ᥎ᥲᥒ \space or \space ⓖіᥒgᥱr \space hi}$
 
 
 
