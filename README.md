@@ -6,7 +6,9 @@
 
 <img src="https://64.media.tumblr.com/c610039279254ae5d4e72e5b3bb1d344/14e2b683a882d826-37/s2048x3072/30f51126640e710f00de5cc8954d2238763de895.pnj" width=500>
 
+<div align="center">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka+One&pause=1000&color=AADDF7&center=true&vCenter=true&width=435&lines=+Ding!+finished+to+perfection.+%E1%B2%98%F0%90%91%BC+)](https://git.io/typing-svg)
 
 
 <div align="center">
