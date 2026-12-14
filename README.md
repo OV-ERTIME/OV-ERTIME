@@ -1,15 +1,12 @@
 
 
 
-
 <div align="center">
 
-<sub>  ata has drama in it beware lmao, this git is only temp, i'll actually do smth for mine soon....
-
-<img src="https://64.media.tumblr.com/2ac9e4a79866388d482237c8e47bbd17/52946d7a4f2a13a0-b0/s2048x3072/1e8c8a29af47437538675616a8be1138282ad8ba.pnj" width=450>
+<img src="https://64.media.tumblr.com/c610039279254ae5d4e72e5b3bb1d344/14e2b683a882d826-37/s2048x3072/30f51126640e710f00de5cc8954d2238763de895.pnj" width=500>
 
 
-
+<img src="https://64.media.tumblr.com/8db762e3f1c4088a5901fe1a212419c8/e4edb4b8dacc66d8-84/s250x400/9e9b91936ecda2930563e6d1a7767f8fdf6a9254.jpg" width=150> <img src="https://64.media.tumblr.com/a337e19b52961dfd570380c7d9a0b85f/e4edb4b8dacc66d8-9c/s250x400/d94c2cefb28bb5dd2c220512a2997038b409fc41.jpg" width=150> <img src="https://64.media.tumblr.com/0cefe611d991a1c8664a22d36fd2f03b/e4edb4b8dacc66d8-ca/s250x400/64325d3fbc0c8030b1183307148eeb963aac9efe.jpg" width=150>
 
   
 [ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page) ⠀⠀⠀  [read](https://docs.google.com/document/d/1TIR2gJnJPu51qK4d5JBx5SVLBZVVYWsgqOZ3cXqBM3w/edit?tab=t.0)
@@ -21,4 +18,8 @@
   <summary>friends</summary>
   
 [gordon](https://github.com/fredmcsm) , [puppy](https://github.com/pwn-y) , [andre](https://github.com/WICKEDPUP) , [soul](https://github.com/hauntwick) , [mally](https://github.com/mallyblaze) , [andrew](https://github.com/Sproutkin) , [mason](https://github.com/R0TT3NB3RRY) , [lumi](https://github.com/luminescent-oceans) , [alex](https://github.com/hollylace) , [disco](https://github.com/mrgatoou) , [vynical](https://github.com/pebbledays) , [rjx](https://github.com/DreamsAndRJX) , [lewis](https://github.com/V4MPZNF4NGZ) , [yona](https://github.com/celebratorycandies) , [bugbo](https://github.com/bugbohimself), [flowerboy](https://github.com/fIowerboy) , [vy](https://github.com/vysters) , [flins](https://github.com/l4nternfae) 
-  
+
+</summary> </details>
+
+
+  <img src="https://64.media.tumblr.com/1790ce72211dcd8231bb58bfc5cb435f/14e2b683a882d826-66/s2048x3072/4156e83d4d09c823c775e1277d8a0c2b5af425d2.pnj" width=500>
