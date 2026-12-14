@@ -15,7 +15,7 @@
 
 
 
-${\color{#c6eff7} ᥱ᥎ᥲᥒ / ⓖіᥒgᥱr}$
+${\color{#c6eff7} ok damn}$
 
 
 
