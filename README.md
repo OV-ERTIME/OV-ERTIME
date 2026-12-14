@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka+One&pause=1000&color=AADDF7&center=true&vCenter=true&width=435&lines=+Ding!+finished+to+perfection.+%E1%B2%98%F0%90%91%BC+)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka+One&size=15&pause=1000&color=F7EEB4&center=true&vCenter=true&width=435&lines=+Ding!+finished+to+perfection.+%E1%B2%98%F0%90%91%BC+)](https://git.io/typing-svg)
 
 
 <div align="center">
