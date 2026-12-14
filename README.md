@@ -13,7 +13,8 @@
 
 <img src="https://64.media.tumblr.com/e5cfbf620795091d7ea60024fd3e63d5/54ae1eb2d79866e3-b7/s75x75_c1/d1279fae2c8a87c8d10240eec10dc3debf4df8ae.gif" width=20>
 
-$${\color{pink}ᥱ᥎ᥲᥒ\ or\  ⓖіᥒgᥱr\  !\  }$$ 
+${\color{#c6eff7} ᥱ᥎ᥲᥒ \space or \space ⓖіᥒgᥱr}$
+
 
 <img src="https://64.media.tumblr.com/8db762e3f1c4088a5901fe1a212419c8/e4edb4b8dacc66d8-84/s250x400/9e9b91936ecda2930563e6d1a7767f8fdf6a9254.jpg" width=150> <img src="https://64.media.tumblr.com/a337e19b52961dfd570380c7d9a0b85f/e4edb4b8dacc66d8-9c/s250x400/d94c2cefb28bb5dd2c220512a2997038b409fc41.jpg" width=150> <img src="https://64.media.tumblr.com/0cefe611d991a1c8664a22d36fd2f03b/e4edb4b8dacc66d8-ca/s250x400/64325d3fbc0c8030b1183307148eeb963aac9efe.jpg" width=150>
 
