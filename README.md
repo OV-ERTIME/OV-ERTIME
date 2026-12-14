@@ -41,7 +41,8 @@
 <details>
   <summary><sub>ppl who copied me lmao</summary>
 
-<img width="199" height="229" alt="image" src="https://github.com/user-attachments/assets/aa041b7d-dea0-4991-ae26-1ae338597f77" />
+<img width="199" height="229" alt="image" src="https://github.com/user-attachments/assets/aa041b7d-dea0-4991-ae26-1ae338597f77" /> <img width="233" height="220" alt="image" src="https://github.com/user-attachments/assets/6a3a06e7-1b8c-4443-a53f-87d89c149c57" /> (this one a joke thoe so its ok cuz its my friends)
+
 
 </summary> </details>
 
