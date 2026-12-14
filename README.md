@@ -36,4 +36,6 @@
 </summary> </details>
 
 
+<img src="https://64.media.tumblr.com/d5383456af8695c124f505f3cccb9b37/54ae1eb2d79866e3-23/s75x75_c1/2fbdb874d56dbbbb3182aff45144c2e8bb233a5e.gif" width=20>
+
   <img src="https://64.media.tumblr.com/1790ce72211dcd8231bb58bfc5cb435f/14e2b683a882d826-66/s2048x3072/4156e83d4d09c823c775e1277d8a0c2b5af425d2.pnj" width=500>
