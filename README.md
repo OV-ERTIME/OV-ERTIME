@@ -8,7 +8,10 @@
 
 
 
-<img src="https://64.media.tumblr.com/e5cfbf620795091d7ea60024fd3e63d5/54ae1eb2d79866e3-b7/s75x75_c1/d1279fae2c8a87c8d10240eec10dc3debf4df8ae.gif" width=10>
+
+<div align="center">
+
+<img src="https://64.media.tumblr.com/e5cfbf620795091d7ea60024fd3e63d5/54ae1eb2d79866e3-b7/s75x75_c1/d1279fae2c8a87c8d10240eec10dc3debf4df8ae.gif" width=20>
 
 ᥱ᥎ᥲᥒ / ⓖіᥒgᥱr
 
