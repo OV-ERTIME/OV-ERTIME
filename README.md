@@ -38,7 +38,12 @@
 
 </summary> </details>
 
+<details>
+  <summary><sub>ppl who copied me lmao</summary>
 
+<img width="199" height="229" alt="image" src="https://github.com/user-attachments/assets/aa041b7d-dea0-4991-ae26-1ae338597f77" />
+
+</summary> </details>
 
 <div align="center">
 
