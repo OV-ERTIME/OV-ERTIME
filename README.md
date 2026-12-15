@@ -39,7 +39,7 @@
 </summary> </details>
 
 <details>
-  <summary><sub>situation was solved</summary>
+  <summary><sub>situation was solved (read)</summary>
 
   <sub>[read what happened](https://github.com/OV-ERTIME/evanbob/tree/main)
 
