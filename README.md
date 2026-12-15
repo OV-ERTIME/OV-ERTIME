@@ -41,6 +41,8 @@
 <details>
   <summary><sub>situation was solved</summary>
 
+  <sub>[read what happened](https://github.com/OV-ERTIME/evanbob/tree/main)
+
 <img width="566" height="338" alt="image" src="https://github.com/user-attachments/assets/a07dc19a-75a7-47ea-a962-4e71a030c0df" />
 
 
