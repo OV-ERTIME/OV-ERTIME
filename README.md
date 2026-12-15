@@ -41,9 +41,10 @@
 <details>
   <summary><sub>situation was solved</summary>
 
-situation was solved tysm for re-putting the credits :) i have the code saved just in case it might happen again but ty to everyone who did something to solve it :D
+<img width="566" height="338" alt="image" src="https://github.com/user-attachments/assets/a07dc19a-75a7-47ea-a962-4e71a030c0df" />
 
 
+credits you all 
 
 
 
