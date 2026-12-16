@@ -39,7 +39,7 @@
 </summary> </details>
 
 <details>
-  <summary><sub>situation was solved (read)</summary>
+  <summary><sub>bullshit u can read</summary>
 
   <sub>[read what happened](https://github.com/OV-ERTIME/evanbob/tree/main)
 
@@ -47,6 +47,13 @@
 
 
 credits you all #ikdomosfriendsareinthisphotoijustthinkitsfunny
+
+
+<img width="399" height="78" alt="image" src="https://github.com/user-attachments/assets/28e338e3-42ea-486e-a773-79385ddaace9" />
+
+someone mad that the suibaiting didnt work
+
+https://github.com/user-attachments/assets/2054563d-7870-4e28-b10d-d4dbcf1da2cf
 
 
 
