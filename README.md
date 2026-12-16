@@ -30,7 +30,7 @@
   
 <sub>[ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page) ⠀⠀⠀  [read](https://docs.google.com/document/d/1TIR2gJnJPu51qK4d5JBx5SVLBZVVYWsgqOZ3cXqBM3w/edit?tab=t.0) ⠀⠀⠀   [tree](https://colormytree.me/2026/01M8VX0Z14GX3G0KTAYRCSKQRN)
 
-<sub><sub> everything you hear or see about me has been handled privately somewhat situated or just for the purpose of talking shit. 
+<sub><sub> Everything you hear or see about me has been handled privately somewhat situated or just for the purpose of talking shit. 
 
 
 <sub><sub>Please ask me on my ATA if you have any questions on the stuff you've heard about me.
