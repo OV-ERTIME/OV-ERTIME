@@ -39,21 +39,9 @@
 </summary> </details>
 
 <details>
-  <summary><sub>bullshit u can read</summary>
+  <summary><sub>For Timmy or His BF</summary>
 
-  <sub>[read what happened](https://github.com/OV-ERTIME/evanbob/tree/main)
-
-<img width="566" height="338" alt="image" src="https://github.com/user-attachments/assets/a07dc19a-75a7-47ea-a962-4e71a030c0df" />
-
-
-credits you all #ikdomosfriendsareinthisphotoijustthinkitsfunny
-
-
-<img width="399" height="78" alt="image" src="https://github.com/user-attachments/assets/28e338e3-42ea-486e-a773-79385ddaace9" />
-
-someone mad that the suibaiting didnt work
-
-https://github.com/user-attachments/assets/2054563d-7870-4e28-b10d-d4dbcf1da2cf
+Sorry for thinking Timmy was suibaiting, i only thought this because i was very angry at the time for the unnecessary message he wrote on his doc, i have only said that because for the past couple of days, he made me feel like i was going to be the reason he tried to end his life, even if i wasn't one of the main reasons. Making your dates public is one if not, one of the easiet ways that can be confused for attention seeking or suibaiting. Timmy has done these types of things multiple times so i already had gotten used to calling those dates attention seeking, Even if i don't like Timmy alot in general i still felt very concerned for Timmy actually trying to do that to himself and when i saw that message my empathy just kinda gotten thrown away and i felt the need to jump to conclusions, and i apologize for that. I hope that Timmy is going to be okay at the hospital even if he only has his phone, i'm glad he has people to still look up too. I'll try to focus on myself more as of now, and try to actually improve on being a better person, so you might not see me on Pony Town as much, not because of this situation but because of me focusing on my mental health, i'll only be on for my friends just to talk to them. I still do highly advise that Timmy gets off the internet or at best learns Internet adequacy, telling people online that you're going to do these things can trigger people, or even worse. As someone who actually went through these things myself, at a more younger age made me just feel mad? in some sort of way, Telling me to get off the Internet when it's actually one of my core parts of my life that has made me feel way happier and away from everything that has become a burden to me, Even if we're both different people, we've had more close experiences. I hope that Timmy actually takes a break from Internet or just pony town at best, It obviously took a toll on you, if what i said or do bothers you this much, my words weren't supposed to be with ill intent nor rude but still took it in a way that made it seem like i was making it for no reason, when the reasons were inside the doc. My thoughts and feelings about Timmy won't change, but i still have the heart to write something to say sorry for when i was obviously at the wrong. Again, i do hope Timmy is doing okay and possibly will get the help he needs, I'll learn to be a better and more well-respected person (even if i am restricted from the help i actually need and it's stated and i haven't for a long TIME now, so i just wanna put that there... i'll still try reguardless) and i hope Timmy does the same. 
 
 
 
