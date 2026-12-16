@@ -3,6 +3,8 @@
 
 <div align="center">
 
+
+
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FOV-ERTIME&label=%DD%81%F0%9F%87%A8%E2%80%8C%E1%B5%92%E1%B5%92%E1%B5%8F%E2%81%B1%E1%B5%89%20%E2%93%91%E2%81%B1%E1%B5%97e%CD%9Fs%CD%9F&labelColor=%23f7c6e4&countColor=%23c6eff7&style=plastic&labelStyle=none) <img src="https://64.media.tumblr.com/11052f4d0dad799448f97ddc69669c51/713d7f996b99c4b1-53/s75x75_c1/df4f5291c26d0acbb0d2c0a9b95400dd8d1e6235.gifv" width=20>
 
 <img src="https://64.media.tumblr.com/c610039279254ae5d4e72e5b3bb1d344/14e2b683a882d826-37/s2048x3072/30f51126640e710f00de5cc8954d2238763de895.pnj" width=500>
@@ -28,7 +30,10 @@
   
 <sub>[ata](https://fritz.atabook.org) ⠀⠀⠀ [straw](https://evanbob.straw.page) ⠀⠀⠀  [read](https://docs.google.com/document/d/1TIR2gJnJPu51qK4d5JBx5SVLBZVVYWsgqOZ3cXqBM3w/edit?tab=t.0) ⠀⠀⠀   [tree](https://colormytree.me/2026/01M8VX0Z14GX3G0KTAYRCSKQRN)
 
+<sub><sub> everything you hear or see about me has been handled privately somewhat situated or just for the purpose of talking shit. 
 
+
+<sub><sub>Please ask me on my ATA if you have any questions on the stuff you've heard about me.
 
   
 <details>
